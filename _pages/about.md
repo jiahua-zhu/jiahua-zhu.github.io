@@ -7,18 +7,21 @@ redirect_from:
   - /about.html
 ---
 
-I am a **Ph.D. student in Artificial Intelligence** at **Beihang University**.
+I am a **Ph.D. student in Artificial Intelligence** at **Beihang University**, where I study **multi-agent systems**, **remote sensing foundation models**, and **multimodal learning**.
 
-## Research Interests
+I earned my **bachelor's degree** in 2023 from what is now the School of Artificial Intelligence at China University of Geosciences (Beijing). I then studied at the Faculty of Artificial Intelligence at the University of Chinese Academy of Sciences and at the National Institute of Natural Hazards, earning my **M.Sc.** in 2026.
 
-My research focuses on **multi-agent systems**, **remote sensing foundation models**, and **multimodal learning**. In my earlier work, I developed computer vision methods to detect landslides and track landscape changes in remote sensing imagery.
+My research centers on **artificial intelligence for visual understanding**, with a focus on computer vision, visual representation learning, and attention mechanisms. I am also interested in multimodal representation learning and fusion, with current applications in remote sensing image interpretation and natural hazard analysis.
 
 ## Education
 
 - **Ph.D. in Artificial Intelligence**, Beihang University, <span class="text-nowrap">2026–present</span>.
-- **M.E. in Geology**, National Institute for Natural Hazards, Ministry of Emergency Management of China, <span class="text-nowrap">2024–2026</span>.
-- **Graduate study in Remote Sensing Science and Technology**, University of Chinese Academy of Sciences, <span class="text-nowrap">2023–2024</span>.
-- **B.E. in Geographic Information Science**, China University of Geosciences (Beijing), <span class="text-nowrap">2019–2023</span>.
+- **M.Sc.**, Faculty of Artificial Intelligence, University of Chinese Academy of Sciences, and National Institute of Natural Hazards, <span class="text-nowrap">2023–2026</span>.
+- **Bachelor's degree**, School of Artificial Intelligence, China University of Geosciences (Beijing), <span class="text-nowrap">2019–2023</span>.
+
+## Research Interests
+
+Multi-agent systems, remote sensing foundation models, multimodal learning, AI for visual understanding, computer vision, visual representation learning, attention mechanisms, and multimodal representation learning.
 
 ## Publications
 
