@@ -7,6 +7,9 @@ author_profile: true
 
 ## Peer Review
 
+- Reviewer, *IEEE/CVF Conference on Computer Vision and Pattern Recognition* (CVPR).
+- Reviewer, *AAAI Conference on Artificial Intelligence* (AAAI).
+- Reviewer, *IEEE International Conference on Acoustics, Speech and Signal Processing* (ICASSP).
 - Reviewer, *IEEE Transactions on Geoscience and Remote Sensing* (TGRS).
 - Reviewer, *IEEE Geoscience and Remote Sensing Letters* (GRSL).
 
